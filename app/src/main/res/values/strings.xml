@@ -1,2 +1,3 @@
 <resources>
+    <string name="color_code_result_message">Color code #%s is applied!</string>
 </resources>
